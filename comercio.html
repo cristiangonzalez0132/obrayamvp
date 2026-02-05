@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Panel Comercio — ObraYa</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <div>ObraYa <span class="badge">Comercio</span><br /><span class="small">Panel simple</span></div>
+      </a>
+      <nav class="navlinks">
+        <a href="index.html">Inicio</a>
+        <a href="tienda.html">Ver tienda</a>
+        <a href="carrito.html">Carrito <span class="badge" data-cart-badge style="display:none;">0</span></a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="grid">
+      <div class="card col-4">
+        <h2>Ingresar</h2>
+        <p>Panel demostración (sin backend).</p>
+        <div style="margin-top:10px;">
+          <label class="small">Usuario</label>
+          <input class="input" placeholder="comercio@..." />
+        </div>
+        <div style="margin-top:10px;">
+          <label class="small">Contraseña</label>
+          <input class="input" placeholder="••••••••" />
+        </div>
+        <div style="margin-top:12px;">
+          <button class="btn" type="button">Entrar</button>
+          <p class="small" style="margin-top:10px;">* Maqueta HTML/CSS.</p>
+        </div>
+      </div>
+
+      <div class="card col-8">
+        <h2>Pedidos (demo)</h2>
+        <table class="table" style="margin-top:10px;">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Cliente</th>
+              <th>Detalle</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>105</td>
+              <td>Martín</td>
+              <td>Tornillos + cinta + silicona</td>
+              <td><span class="badge">Nuevo</span></td>
+            </tr>
+            <tr>
+              <td>104</td>
+              <td>Lucía</td>
+              <td>Pintura 4L + rodillo</td>
+              <td><span class="badge">Preparando</span></td>
+            </tr>
+            <tr>
+              <td>103</td>
+              <td>Diego</td>
+              <td>Tarugos + mecha</td>
+              <td><span class="badge">Entregado</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="row" style="margin-top:12px;">
+          <a class="btn whatsapp" target="_blank"
+             href="https://wa.me/59890000000?text=Hola%2C%20soy%20de%20ObraYa.%20Te%20contacto%20por%20tu%20pedido%20%23105.%20%C2%BFConfirmamos%20stock%20y%20forma%20de%20pago%3F">
+            Contactar cliente (WhatsApp)
+          </a>
+          <button class="btn secondary" type="button">Preparando</button>
+          <button class="btn secondary" type="button">Listo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:14px;">
+      <h2>Productos (demo)</h2>
+      <div class="grid">
+        <div class="col-6">
+          <label class="small">Nombre</label>
+          <input class="input" placeholder="Ej: Tornillo 6x30 (paquete 20u)" />
+        </div>
+        <div class="col-3">
+          <label class="small">Precio</label>
+          <input class="input" placeholder="$ 0" />
+        </div>
+        <div class="col-3">
+          <label class="small">Unidad</label>
+          <input class="input" placeholder="paquete / unidad / metro" />
+        </div>
+        <div class="col-12" style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn" type="button">Guardar</button>
+          <button class="btn danger" type="button">Desactivar</button>
+        </div>
+      </div>
+      <p class="small" style="margin-top:10px;">En producción esto se conectaría a una base de datos. Para MVP, podés cargar productos vos mismo en data.js.</p>
+    </section>
+
+    <footer class="footer">
+      <div class="small">Panel Comercio — MVP sin integraciones (todo se confirma por WhatsApp).</div>
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

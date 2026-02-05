@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Carrito — ObraYa</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <div>ObraYa <span class="badge">MVP</span><br /><span class="small">Confirmá por WhatsApp</span></div>
+      </a>
+      <nav class="navlinks">
+        <a href="index.html">Inicio</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="comercio.html">Soy comercio</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="grid">
+      <div class="card col-8">
+        <h2>Tu pedido</h2>
+        <p class="small">Tienda: <strong data-cart-store>—</strong></p>
+
+        <table class="table" style="margin-top:10px;">
+          <thead>
+            <tr>
+              <th>Producto</th>
+              <th>Cant.</th>
+              <th>Subtotal</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody data-cart-body>
+            <!-- JS inserta filas -->
+          </tbody>
+        </table>
+
+        <div class="row" style="margin-top:12px;">
+          <select class="select" data-mode>
+            <option>Envío</option>
+            <option>Retiro</option>
+          </select>
+          <select class="select" data-when>
+            <option>Hoy</option>
+            <option>Programado (coordinar)</option>
+          </select>
+        </div>
+
+        <div style="margin-top:12px;">
+          <label class="small">Observaciones</label>
+          <textarea class="textarea" placeholder="Ej: si no hay 6mm, puede ser 5mm. Tocar timbre 2A." data-notes></textarea>
+        </div>
+
+        <div class="kpis" style="margin-top:12px;">
+          <div class="kpi">
+            <strong>Total estimado</strong>
+            <span data-cart-total>$ 0</span>
+          </div>
+          <div class="kpi">
+            <strong>Pago</strong>
+            <span>Se coordina con la ferretería</span>
+          </div>
+        </div>
+
+        <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn secondary" href="tienda.html">Seguir comprando</a>
+          <button class="btn danger" type="button" data-clear-cart>Vaciar carrito</button>
+        </div>
+      </div>
+
+      <aside class="card col-4">
+        <h3>Datos para confirmar</h3>
+
+        <div style="margin-top:10px;">
+          <label class="small">Nombre</label>
+          <input class="input" placeholder="Tu nombre" data-name />
+        </div>
+
+        <div style="margin-top:10px;">
+          <label class="small">Teléfono</label>
+          <input class="input" placeholder="09xxxxxxx" data-phone />
+        </div>
+
+        <div style="margin-top:10px;">
+          <label class="small">Dirección</label>
+          <input class="input" placeholder="Calle, número, apto, barrio" data-address />
+        </div>
+
+        <div style="margin-top:12px;">
+          <p class="small">El mensaje se arma solo con tu carrito.</p>
+          <a class="btn whatsapp" target="_blank" data-wa-btn href="#">
+            Confirmar por WhatsApp
+          </a>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <div class="small">MVP: el comercio confirma stock/precio y coordina el pago.</div>
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

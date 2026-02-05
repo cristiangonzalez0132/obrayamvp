@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ObraYa — Ferreterías cerca</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <div>
+          ObraYa <span class="badge">MVP</span><br />
+          <span class="small">Ferreterías y barracas cerca</span>
+        </div>
+      </a>
+
+      <nav class="navlinks">
+        <a href="index.html">Inicio</a>
+        <a href="carrito.html">Carrito <span class="badge" data-cart-badge style="display:none;">0</span></a>
+        <a href="comercio.html">Soy comercio</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Menos vueltas. Más obra.</h1>
+        <p>Elegí una ferretería cercana, armá tu pedido y confirmalo por WhatsApp. Sin apps, sin complicaciones.</p>
+
+        <div class="kpis">
+          <div class="kpi">
+            <strong>Zona inicial</strong>
+            <span>Montevideo (barrios seleccionados)</span>
+          </div>
+          <div class="kpi">
+            <strong>Pago</strong>
+            <span>Directo con la ferretería</span>
+          </div>
+          <div class="kpi">
+            <strong>Entrega</strong>
+            <span>Envío o retiro</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3 style="margin:0 0 10px;">Buscar</h3>
+        <div class="row">
+          <input class="input" placeholder="Producto (ej: pintura, tornillos, destornillador)" />
+          <input class="input" placeholder="Barrio (ej: Cordón, Centro, Unión)" />
+        </div>
+        <div style="display:flex; gap:10px; margin-top:10px; flex-wrap:wrap;">
+          <a class="btn" href="tienda.html">Ver tienda demo</a>
+          <a class="btn secondary" href="comercio.html">Sumar mi comercio</a>
+        </div>
+        <p class="small" style="margin-top:10px;">* En este MVP, el buscador es visual (sin filtros automáticos).</p>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <h2>Categorías</h2>
+      <span class="small">Elegí rápido</span>
+    </div>
+
+    <div class="pills">
+      <a class="pill" href="tienda.html">Tornillería</a>
+      <a class="pill" href="tienda.html">Herramientas</a>
+      <a class="pill" href="tienda.html">Pintura</a>
+      <a class="pill" href="tienda.html">Electricidad</a>
+      <a class="pill" href="tienda.html">Sanitario</a>
+      <a class="pill" href="tienda.html">Adhesivos</a>
+      <a class="pill" href="tienda.html">Seguridad</a>
+    </div>
+
+    <div class="section-title">
+      <h2>Ferreterías cerca</h2>
+      <span class="small">Demo (datos del MVP)</span>
+    </div>
+
+    <section class="grid">
+      <article class="card col-4 store-card">
+        <div>
+          <h3>Ferretería La Unión</h3>
+          <div class="store-meta">
+            <span>📍 Unión</span>
+            <span>⏱ 45–90 min</span>
+            <span>🚚 Envío $</span>
+          </div>
+        </div>
+        <p>Herramientas, tornillos, electricidad básica.</p>
+        <div class="store-actions">
+          <a class="btn" href="tienda.html">Ver tienda</a>
+          <a class="btn secondary" href="carrito.html">Ir al carrito</a>
+        </div>
+      </article>
+
+      <article class="card col-4 store-card">
+        <div>
+          <h3>Corralón Centro</h3>
+          <div class="store-meta">
+            <span>📍 Centro</span>
+            <span>⏱ Hoy</span>
+            <span>🏪 Retiro</span>
+          </div>
+        </div>
+        <p>Pintura, adhesivos, sanitarios chicos.</p>
+        <div class="store-actions">
+          <a class="btn" href="tienda.html">Ver tienda</a>
+          <a class="btn secondary" href="carrito.html">Ir al carrito</a>
+        </div>
+      </article>
+
+      <article class="card col-4 store-card">
+        <div>
+          <h3>Barraca del Norte</h3>
+          <div class="store-meta">
+            <span>📍 Prado</span>
+            <span>⏱ Programado</span>
+            <span>🚚 Envío $</span>
+          </div>
+        </div>
+        <p>Materiales livianos y herramientas (MVP).</p>
+        <div class="store-actions">
+          <a class="btn" href="tienda.html">Ver tienda</a>
+          <a class="btn secondary" href="carrito.html">Ir al carrito</a>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <div class="small">ObraYa MVP — Pedidos por WhatsApp • Montevideo, Uruguay</div>
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
